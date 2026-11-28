@@ -1,0 +1,10 @@
+# Illustrative synthetic examples only; feature order is defined in CareerPredictor.java
+Python,SQL,Statistics,MachineLearning,DataVisualization,Java,Algorithms,WebDevelopment,Career
+85,80,85,80,70,20,35,10,Data Scientist
+80,90,75,55,85,20,30,15,Data Analyst
+70,60,70,90,35,40,85,10,ML Engineer
+20,20,25,10,20,90,90,65,Software Developer
+65,75,60,30,80,25,35,35,Data Analyst
+90,65,90,85,60,15,30,10,Data Scientist
+75,45,65,85,30,65,90,20,ML Engineer
+25,30,25,10,15,80,85,90,Software Developer
